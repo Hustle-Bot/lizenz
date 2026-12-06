@@ -21,3 +21,4 @@ c908570cd731eee8  # Fassung 3.190.2
 9fbe3c90b5a8afa4  # Fassung 3.190.9
 01e971f01d1ec531  # Fassung 3.190.10
 78423765cf1c7024  # Fassung 3.190.11
+c4e015429de70eca  # Fassung 3.190.12
